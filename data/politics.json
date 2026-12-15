@@ -1,6 +1,371 @@
 {
-  "updatedAt": "2026-12-14T18:34:29+08:00",
+  "updatedAt": "2026-12-16T00:32:30+08:00",
   "days": [
+    {
+      "date": "2026-12-16",
+      "items": [
+        {
+          "url": "https://www.news.cn/politics/20261215/3b6b7586a72d484dadec63fdecb54e68/c.html",
+          "title": "我国“深海勇士”号载人潜水器完成1000次下潜",
+          "source": "新华网",
+          "category": "要闻",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": "记者12月14日从中国科学院深海科学与工程研究所获悉，自2017年入海试验以来，我国“深海勇士”号载人潜水器已累计下潜1000次，共有108家单位的458名科研人员搭乘其开展深海原位观测与海底作业。"
+        },
+        {
+          "url": "https://www.news.cn/politics/20261215/8b2046dd5ea54367b8ca63f1ac746cf8/c.html",
+          "title": "新华社消息丨2026中国新媒体大会在杭州召开",
+          "source": "新华网",
+          "category": "要闻",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": "新华社消息丨2026中国新媒体大会在杭州召开-"
+        },
+        {
+          "url": "https://www.news.cn/politics/20261215/84312b2887894c39bba282d5f7d3a871/c.html",
+          "title": "国家航天局启动航天应急响应机制 保障会宁抗震救灾工作",
+          "source": "新华网",
+          "category": "科技",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": "新华社北京12月14日电记者12月14日从国家航天局获悉，针对会宁5.8级地震，国家航天局第一时间启动航天应急响应机制，统筹协调高分、陆探、吉林一号等系列卫星对地震受灾区域进行应急成像，并同步查询灾区历史影像。自14日10时14分完成首批数"
+        },
+        {
+          "url": "https://www.news.cn/politics/20261215/b76e04ede0194a13bc1c059475e81f47/c.html",
+          "title": "铸牢中华民族共同体意识主题书画展亮相民族文化宫",
+          "source": "新华网",
+          "category": "要闻",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": "12月14日，由国务院参事室中央文史研究馆研究中心主办的“万籽同胞——铸牢中华民族共同体意识主题书画展”在民族文化宫开幕。"
+        },
+        {
+          "url": "https://www.news.cn/politics/20261215/eef00b425508443780b076953a8e3a71/c.html",
+          "title": "大范围雨雪天气进入最强时段 专家提示注意防寒保暖",
+          "source": "新华网",
+          "category": "要闻",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": "新华社北京12月14日电题：大范围雨雪天气进入最强时段专家提示注意防寒保暖"
+        },
+        {
+          "url": "https://www.news.cn/politics/20261214/fd6912aa9b04406f88194a1ebd99a830/c.html",
+          "title": "风雪驰援 守望会宁——震区首日见闻",
+          "source": "新华网",
+          "category": "要闻",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": "新华社兰州12月14日电题：风雪驰援守望会宁——震区首日见闻"
+        },
+        {
+          "url": "https://www.news.cn/politics/20261214/4a6b51a8da554b37ae96e644cf9299b7/c.html",
+          "title": "国务院抗震救灾指挥部、应急管理部对甘肃会宁县地震启动国家地震灾害三级应急响应",
+          "source": "新华网",
+          "category": "要闻",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": "中国地震台网正式测定：12月14日05时13分，在甘肃白银市会宁县（北纬35.79度，东经105.38度）发生5.8级地震，震源深度10公里。"
+        },
+        {
+          "url": "https://www.news.cn/politics/20261214/c71ea6c5909b44479c87692a5488dbee/c.html",
+          "title": "中东部雨雪冰冻天气进入降雪最强时段 河南湖北局地或现大暴雪",
+          "source": "新华网",
+          "category": "要闻",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": "今明两天（12月14日至15日），中东部大范围雨雪冰冻天气将持续，并且降雪会进入此次过程的最强时段，河南、湖北局地或现大暴雪。同时，中东部气温将明显下降，最高气温0℃线会南压至湖北到安徽中部一带，大片地区将创立秋以来气温新低。"
+        },
+        {
+          "url": "https://www.news.cn/politics/20261214/5a1e424c519e401fa20cd0d73577e046/c.html",
+          "title": "哈尔滨网红大雪人已基本建成",
+          "source": "新华网",
+          "category": "要闻",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": "记者12月13日在哈尔滨音乐长廊看到，网红大雪人已基本建成。工作人员在做最后的细节完善与收尾工作，不少市民游客在打卡拍照。今冬的网红大雪人整体高度创历年新高，成品达19.5米。"
+        },
+        {
+          "url": "https://www.news.cn/politics/20261211/f35ef2a8359d4013b6204f6c5805ebfc/c.html",
+          "title": "坚定信心凝聚共识 推动经济持续向新向优向好发展——与会同志谈贯彻落实中央经济工作会议精神",
+          "source": "新华网",
+          "category": "经济",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": "新华社北京12月10日电题：坚定信心凝聚共识推动经济持续向新向优向好发展——与会同志谈贯彻落实中央经济工作会议精神"
+        },
+        {
+          "url": "https://www.news.cn/politics/20261211/3064135b132b43439ec7f009e7d9bed9/c.html",
+          "title": "2026年“最佳旅游乡村”4村入选，你想去哪个",
+          "source": "新华网",
+          "category": "要闻",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": "2026年“最佳旅游乡村”4村入选，你想去哪个-"
+        },
+        {
+          "url": "https://www.news.cn/politics/20261210/effd95f8c0b04e789d2130ac6fb58551/c.html",
+          "title": "两部门发布标准，从源头保障饮水安全",
+          "source": "新华网",
+          "category": "政策",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": "新华社北京12月10日电（记者高敬）生态环境部与国家市场监督管理总局近日联合发布《饮用水水源地水环境质量标准》（GB3838.1—2026），以加强饮用水水源地环境保护，从源头保障饮水安全，保障公众健康。"
+        },
+        {
+          "url": "https://www.news.cn/politics/20261210/c67046c70e69474cb440d8360a52f094/c.html",
+          "title": "逐梦空天，中国航展空军招飞展区等你来",
+          "source": "新华网",
+          "category": "要闻",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        },
+        {
+          "url": "https://www.news.cn/politics/20261210/df03dee2b17444efb0dab22347eebb9b/c.html",
+          "title": "世界最大直径高铁盾构隧道贯通 超级工程如何炼成",
+          "source": "新华网",
+          "category": "要闻",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        },
+        {
+          "url": "https://www.news.cn/politics/20261210/990a8808f5a74075b09755e357da084f/c.html",
+          "title": "我国成功发射遥感五十六号22-27星",
+          "source": "新华网",
+          "category": "要闻",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        },
+        {
+          "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
+          "url": "http://politics.people.com.cn/n1/2026/1215/c1024-40851293.html",
+          "source": "人民网",
+          "category": "要闻",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        },
+        {
+          "title": "习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文）",
+          "url": "http://politics.people.com.cn/n1/2026/1215/c1024-40851297.html",
+          "source": "人民网",
+          "category": "要闻",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        },
+        {
+          "title": "习近平会见法国总统马克龙",
+          "url": "http://politics.people.com.cn/n1/2026/1215/c1024-40851662.html",
+          "source": "人民网",
+          "category": "要闻",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        },
+        {
+          "title": "习近平会见英国首相伯纳姆",
+          "url": "http://politics.people.com.cn/n1/2026/1215/c1024-40851593.html",
+          "source": "人民网",
+          "category": "要闻",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        },
+        {
+          "title": "习近平会见欧洲理事会主席、欧盟委员会主席",
+          "url": "http://politics.people.com.cn/n1/2026/1215/c1024-40851296.html",
+          "source": "人民网",
+          "category": "要闻",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        },
+        {
+          "title": "一见·从G20看完善全球经济治理的中国方案",
+          "url": "http://politics.people.com.cn/n1/2026/1215/c461001-40851993.html",
+          "source": "人民网",
+          "category": "政策",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        },
+        {
+          "title": "\"贸易畅通对全球经济‘肌体’健康至关重要\"",
+          "url": "http://politics.people.com.cn/n1/2026/1215/c461001-40851994.html",
+          "source": "人民网",
+          "category": "经济",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        },
+        {
+          "title": "共谋全球治理 共商全球发展",
+          "url": "http://world.people.com.cn/n1/2026/1215/c1002-40851318.html",
+          "source": "人民网",
+          "category": "要闻",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        },
+        {
+          "title": "于逆风中坚守 在开放中共赢",
+          "url": "https://world.people.com.cn/n1/2026/1215/c1002-40851320.html",
+          "source": "人民网",
+          "category": "要闻",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        },
+        {
+          "title": "弥合智能鸿沟 完善治理规则",
+          "url": "http://world.people.com.cn/n1/2026/1215/c1002-40851381.html",
+          "source": "人民网",
+          "category": "要闻",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        },
+        {
+          "title": "开放合作,驱散寒意的暖流",
+          "url": "http://world.people.com.cn/n1/2026/1215/c1002-40851319.html",
+          "source": "人民网",
+          "category": "国际",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        },
+        {
+          "title": "\"推动构建开放型世界经济的重要力量\"",
+          "url": "http://world.people.com.cn/n1/2026/1215/c1002-40851321.html",
+          "source": "人民网",
+          "category": "经济",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        },
+        {
+          "title": "文章指出，建设现代化产业体系是要实现产业体系整体跃升，夯实新发展格局的产业基础",
+          "url": "http://politics.people.com.cn/n1/2026/1215/c1001-40851896.html",
+          "source": "人民网",
+          "category": "要闻",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        },
+        {
+          "title": "《生产安全事故隐患排查治理条例》",
+          "url": "http://politics.people.com.cn/n1/2026/1215/c461001-40851974.html",
+          "source": "人民网",
+          "category": "政策",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        },
+        {
+          "title": "赵乐际对阿尔及利亚进行正式友好访问",
+          "url": "http://politics.people.com.cn/n1/2026/1215/c1024-40851987.html",
+          "source": "人民网",
+          "category": "国际",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        },
+        {
+          "title": "王沪宁出席民主党派、无党派人士\"四新\"、\"三好\"评选表彰大会",
+          "url": "http://politics.people.com.cn/n1/2026/1215/c1024-40851983.html",
+          "source": "人民网",
+          "category": "要闻",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        },
+        {
+          "title": "人民日报评论员:加强民生保障,促进共同富裕",
+          "url": "http://opinion.people.com.cn/n1/2026/1215/c461529-40852026.html",
+          "source": "人民网",
+          "category": "民生",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        },
+        {
+          "title": "持之以恒推进全面从严治党是全党的共同政治责任",
+          "url": "http://opinion.people.com.cn/n1/2026/1215/c461530-40851344.html",
+          "source": "人民网",
+          "category": "要闻",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        },
+        {
+          "title": "为中美关系长远发展厚植民意基础",
+          "url": "http://opinion.people.com.cn/n1/2026/1215/c461529-40851301.html",
+          "source": "人民网",
+          "category": "要闻",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        },
+        {
+          "title": "公司远程清除数据?员工手机不是\"延伸工位\"",
+          "url": "http://opinion.people.com.cn/n1/2026/1215/c436867-40851831.html",
+          "source": "人民网",
+          "category": "经济",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        },
+        {
+          "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+          "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+          "source": "中国政府网",
+          "category": "政策",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        },
+        {
+          "title": "生产安全事故隐患排查治理条例",
+          "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+          "source": "中国政府网",
+          "category": "政策",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        },
+        {
+          "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+          "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
+          "source": "中国政府网",
+          "category": "政策",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        },
+        {
+          "title": "跨境赌博防治条例",
+          "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+          "source": "中国政府网",
+          "category": "政策",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        },
+        {
+          "title": "中共中央印发《中国共产党地方委员会工作条例》",
+          "url": "https://www.gov.cn/zhengce/202611/content_7086080.htm",
+          "source": "中国政府网",
+          "category": "政策",
+          "date": "2026-12-16",
+          "time": "00:32",
+          "summary": ""
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "items": [
@@ -32117,736 +32482,6 @@
           "category": "政策",
           "date": "2026-09-17",
           "time": "09:12",
-          "summary": ""
-        }
-      ]
-    },
-    {
-      "date": "2026-09-16",
-      "items": [
-        {
-          "url": "https://www.news.cn/politics/20260915/55059f5f97a9472d86d5857db79c3997/c.html",
-          "title": "“地球的红飘带——文学中的红军长征”展览在京开幕",
-          "source": "新华网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": "新华社北京9月15日电由中国作协主办的“地球的红飘带——文学中的红军长征”展览，9月15日在中国现代文学馆开幕。展览共分“万水千山只等闲”“革命理想高于天”“世界是怎样知道长征的”“风景这边独好”四个单元。"
-        },
-        {
-          "url": "https://www.news.cn/politics/20260915/d712ee7b3c7842c29b4f810a97b48ee7/c.html",
-          "title": "2026长江文明论坛聚焦世界大河文明交流互鉴",
-          "source": "新华网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": "新华社重庆9月15日电（记者周文冲）2026长江文明论坛9月15日在重庆开幕。"
-        },
-        {
-          "url": "https://www.news.cn/politics/20260915/dc4a486872cb46cd85e92c892db7dbce/c.html",
-          "title": "2026年中国经济社会论坛在杭州举行",
-          "source": "新华网",
-          "category": "经济",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": "新华社杭州9月15日电（记者段菁菁）2026年中国经济社会论坛15日在杭州举行，85位中外嘉宾围绕“完善全球治理体系，迈向人类命运共同体”深入交流。全国政协副主席兼秘书长、中国经济社会理事会主席王东峰出席并发表主旨讲话。"
-        },
-        {
-          "url": "https://www.news.cn/politics/20260915/d735e4edec4948a081dd0f11e553754a/c.html",
-          "title": "2026年民族团结进步宣传周将于9月21日至27日举办",
-          "source": "新华网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": "新华社北京9月15日电（记者唐健辉、范思翔）记者从9月15日在京举行的2026年民族团结进步宣传周活动媒体通气会上获悉，《中华人民共和国民族团结进步促进法》施行后的首个民族团结进步宣传周将于9月21日至27日举办。"
-        },
-        {
-          "url": "https://www.news.cn/politics/20260915/198e5b7f5bf54fcdaf2eab9d5b3c9c5e/c.html",
-          "title": "我国将加强旅游产业“空间供给”",
-          "source": "新华网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": "新华社北京9月15日电（记者王立彬）确保架空步道、栈道等小型零星旅游用地供应，探索土地、森林等自然资源资产组合供应，我国将加强旅游业“空间供给”，促进旅游业高质量发展。"
-        },
-        {
-          "url": "https://www.news.cn/politics/20260915/3c608dbfc24b43008bb3f5537130d3d0/c.html",
-          "title": "平陆运河航区正式公布",
-          "source": "新华网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": "新华社南宁9月15日电（记者郭轶凡）记者从广西海事局获悉，9月15日，平陆运河航区正式对外公布，运河内河段自南宁横州市平塘江口至河海分界线，暂定为内河B级航区，标志着平陆运河航区体系全面确立。"
-        },
-        {
-          "url": "https://www.news.cn/politics/20260915/0c9a98b73c4e43b294f01c1803fbf511/c.html",
-          "title": "新华社消息丨电子信息制造业发展“十五五”规划发布",
-          "source": "新华网",
-          "category": "政策",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": "新华社消息丨电子信息制造业发展“十五五”规划发布-"
-        },
-        {
-          "url": "https://www.news.cn/politics/20260915/4ca21639d4894e06aaba070d0552478e/c.html",
-          "title": "两部门对海南启动国家自然灾害救助四级应急响应",
-          "source": "新华网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": "按照《国家自然灾害救助应急预案》，9月15日，国家防减救灾委、应急管理部针对近期强降雨对海南造成的严重灾害影响，启动国家自然灾害救助四级应急响应，派出工作组紧急赶赴灾区实地查看灾情，指导和协助地方做好灾情核查、群众转移安置、基本生活保障等灾"
-        },
-        {
-          "url": "https://www.news.cn/politics/20260915/f3f1c5b1be9c4dd5917caed8851f0442/c.html",
-          "title": "2026年8月份70个大中城市商品住宅销售价格变动情况",
-          "source": "新华网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": "2.调查方法：新建商品住宅销售价格调查为全面调查，基础数据采用当地房地产管理部门的网签数据；二手住宅销售价格调查为重点调查和典型调查相结合，基础数据来源于房地产经纪机构或房屋居住服务平台等相关企业上报和调查员实地采价。"
-        },
-        {
-          "url": "https://www.news.cn/politics/20260915/6e8bc9e33b05472a9fbd2a345e18ff38/c.html",
-          "title": "华西地区降雨将增多增强 北方大部温差较大一日如两季",
-          "source": "新华网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": "今天（9月15日）起，华西地区降雨将增多增强，四川东部、重庆、湖北等地大到暴雨陆续上线，同时华南沿海部分地区仍需防范强降雨。由于冷空气实力较弱，未来几天全国大部气温会处于较常年同期偏高的水平，其中北方大部昼夜温差较大，西北、华北不少地方将体"
-        },
-        {
-          "url": "https://www.news.cn/politics/20260915/e78ae21eecbe45849ed5d02ec81f88ef/c.html",
-          "title": "万米高空，“网上冲浪”咋实现",
-          "source": "新华网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": "近期，不少乘坐东方航空宽体机航班的旅客，享受到了万米高空上流畅的上网服务。飞机上用网络，安全吗？"
-        },
-        {
-          "url": "https://www.news.cn/politics/20260915/1f030d732efe40ffa101c9cae04a2dd0/c.html",
-          "title": "“平陆运河战队”何以能成",
-          "source": "新华网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": "1300余名党员干部、2万余名建设者奋战一线，工程4年完工——"
-        },
-        {
-          "url": "https://www.news.cn/politics/20260914/2b17a8518f4b443f802e42482395a5b3/c.html",
-          "title": "校馆弦歌丨中央民族大学图书馆 典籍里的团结密码",
-          "source": "新华网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        },
-        {
-          "url": "https://www.news.cn/politics/20260914/250ef9aec34246eaa9d3cbe9746ac639/c.html",
-          "title": "工业和信息化部：健全行业账款支付规则",
-          "source": "新华网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        },
-        {
-          "url": "https://www.news.cn/politics/20260914/148fd317428541bdb516c720d76a7802/c.html",
-          "title": "国家卫健委：进一步营造生育友好环境",
-          "source": "新华网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        },
-        {
-          "title": "和音丨共同书写全球南方团结自强新篇章",
-          "url": "http://opinion.people.com.cn/n1/2026/0914/c461529-40797890.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        },
-        {
-          "title": "开创“大金砖合作”高质量发展新局面",
-          "url": "http://opinion.people.com.cn/n1/2026/0911/c461529-40796447.html",
-          "source": "人民网",
-          "category": "国际",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        },
-        {
-          "title": "为应对时代挑战发挥更大金砖作用",
-          "url": "http://world.people.com.cn/n1/2025/0910/c1002-40560419.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        },
-        {
-          "title": "携手推动“大金砖合作”高质量发展",
-          "url": "http://world.people.com.cn/n1/2026/0912/c1002-40797304.html",
-          "source": "人民网",
-          "category": "国际",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        },
-        {
-          "title": "勇做时代先锋 展现金砖担当",
-          "url": "http://opinion.people.com.cn/n1/2026/0913/c461529-40797640.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        },
-        {
-          "title": "金砖国家媒体人、专家：期待2027金砖“中国年”",
-          "url": "http://world.people.com.cn/n1/2026/0914/c1002-40798401.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        },
-        {
-          "title": "习近平结束出席金砖国家领导人第十八次会晤",
-          "url": "http://politics.people.com.cn/n1/2026/0914/c1024-40797887.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        },
-        {
-          "title": "为全球南方聚力 启金砖合作新程",
-          "url": "http://politics.people.com.cn/n1/2026/0914/c461001-40797888.html",
-          "source": "人民网",
-          "category": "国际",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        },
-        {
-          "title": "习近平出席金砖国家领导人第十八次会晤第二阶段会议并发表重要讲话",
-          "url": "http://politics.people.com.cn/n1/2026/0914/c1024-40797886.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        },
-        {
-          "title": "习近平出席金砖国家领导人第十八次会晤第一阶段会议并发表重要讲话",
-          "url": "http://politics.people.com.cn/n1/2026/0913/c1024-40797627.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        },
-        {
-          "title": "从喀山、天津到新德里,习主席都提到中印最大\"公约数\"",
-          "url": "http://politics.people.com.cn/n1/2026/0913/c461001-40797821.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        },
-        {
-          "title": "开启金砖合作第三个\"金色十年\",习近平阐述中国主张",
-          "url": "http://politics.people.com.cn/n1/2026/0914/c461001-40798607.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        },
-        {
-          "title": "金砖国家领导人第十八次会晤新德里宣言(全文)",
-          "url": "http://politics.people.com.cn/n1/2026/0914/c1001-40798629.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        },
-        {
-          "title": "金砖国家致力于做推动文明互鉴的先锋",
-          "url": "http://world.people.com.cn/n1/2026/0914/c1002-40797921.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        },
-        {
-          "title": "习近平：坚守为民初心矢志担当奉献 做党和人民的忠诚卫士",
-          "url": "http://politics.people.com.cn/n1/2026/0916/c1024-40799323.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        },
-        {
-          "title": "用心用情服务群众 兢兢业业守护安宁",
-          "url": "http://politics.people.com.cn/n1/2026/0916/c461001-40799321.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        },
-        {
-          "title": "今日谈丨守百姓幸福 护家国平安",
-          "url": "http://opinion.people.com.cn/n1/2026/0916/c461529-40799327.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        },
-        {
-          "title": "《求是》发表习近平重要文章",
-          "url": "http://politics.people.com.cn/n1/2026/0916/c1024-40799324.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        },
-        {
-          "title": "风聚千帆劲!100秒看习近平南亚之行三大成果",
-          "url": "http://politics.people.com.cn/n1/2026/0916/c461001-40799577.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        },
-        {
-          "title": "韩正出席第十三届北京香山论坛欢迎晚宴并致辞",
-          "url": "http://politics.people.com.cn/n1/2026/0916/c1001-40799325.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        },
-        {
-          "title": "中共中央办公厅 国务院办公厅 中央军委办公厅印发《退役军人服务和保障“十五五”规划》",
-          "url": "https://www.gov.cn/zhengce/202609/content_7081017.htm",
-          "source": "中国政府网",
-          "category": "政策",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        },
-        {
-          "title": "市场监督管理所条例",
-          "url": "https://www.gov.cn/zhengce/content/202609/content_7080735.htm",
-          "source": "中国政府网",
-          "category": "政策",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        },
-        {
-          "title": "国务院办公厅关于加强中小企业回款难问题治理有关工作的通知",
-          "url": "https://www.gov.cn/zhengce/content/202609/content_7080627.htm",
-          "source": "中国政府网",
-          "category": "政策",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        },
-        {
-          "title": "电力安全事故应急处置和调查处理条例",
-          "url": "https://www.gov.cn/zhengce/content/202609/content_7080188.htm",
-          "source": "中国政府网",
-          "category": "政策",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        },
-        {
-          "title": "中办国办印发《党政领导干部生态环境损害责任追究办法》",
-          "url": "https://www.gov.cn/zhengce/202608/content_7079098.htm",
-          "source": "中国政府网",
-          "category": "政策",
-          "date": "2026-09-16",
-          "time": "09:11",
-          "summary": ""
-        }
-      ]
-    },
-    {
-      "date": "2026-09-15",
-      "items": [
-        {
-          "url": "https://www.news.cn/politics/20260908/09d874256d0a4d88bb59a6e8f5eca660/c.html",
-          "title": "中国天眼构建世界最大中性氢星系样本库",
-          "source": "新华网",
-          "category": "要闻",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": "新华社北京9月8日电（记者胡喆）记者从中国科学院国家天文台获悉，由国家天文台姜鹏团队牵头的中国天眼FAST中性氢巡天项目（FASHI），发布第二期数据集FASHIDR2，构建起当今世界规模最大的中性氢星系样本库，相关成果9月8日发表在学术期"
-        },
-        {
-          "url": "https://www.news.cn/politics/20260914/250ef9aec34246eaa9d3cbe9746ac639/c.html",
-          "title": "工业和信息化部：健全行业账款支付规则",
-          "source": "新华网",
-          "category": "要闻",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": "9月14日，国务院新闻办公室举行国务院政策例行吹风会，介绍加强中小企业回款难问题治理有关工作情况，并答记者问。工业和信息化部副部长柯吉欣表示，健全行业账款支付规则。提出分行业明确合理账期，结合行业实际制定完善结算支付管理规定，明确“付款四项"
-        },
-        {
-          "url": "https://www.news.cn/politics/20260914/148fd317428541bdb516c720d76a7802/c.html",
-          "title": "国家卫健委：进一步营造生育友好环境",
-          "source": "新华网",
-          "category": "要闻",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": "新华社北京9月14日电国家卫生健康委主任雷海潮9月14日在国新办举行的“开局起步‘十五五’”系列主题新闻发布会上介绍，要继续推进托幼一体化发展，支持社区、用人单位举办托育服务机构，让居民能够就近、就便以相对可负担的价格获得托育服务支持。提高"
-        },
-        {
-          "url": "https://www.news.cn/politics/20260914/66e4c559b47f485897604ddb68590da2/c.html",
-          "title": "今天华南部分地区雨势仍强 中东部未来一周天气晴好气温偏高",
-          "source": "新华网",
-          "category": "要闻",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": "今天（9月14日），华南一带仍有明显降雨，其中海南岛雨势强劲，明天起西南地区降雨也会增强；伴随阴雨，西南地区和华南多地气温将略微偏低。而在中东部，未来一周以晴好天气为主，最高气温将以偏高为主，其中北方昼夜温差较大，早晚凉意明显，需根据气温变"
-        },
-        {
-          "url": "https://www.news.cn/politics/20260914/daefcd0be11f4918901f3075682ffd83/c.html",
-          "title": "中国好人特别节目礼赞凡人微光 传递文明薪火",
-          "source": "新华网",
-          "category": "要闻",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": "新华社北京9月14日电2026年中国好人特别节目9月13日晚在中央广播电视总台央视综合频道首播，9月14日晚在中央广播电视总台央视社会与法频道重播。节目重点讲述了10人（组）平凡英雄的感人故事。"
-        },
-        {
-          "url": "https://www.news.cn/politics/20260911/7f98f8c0e08c4c0e9503279d50edee52/c.html",
-          "title": "文化中国行丨千年溇港，藏着东方治水“密码”",
-          "source": "新华网",
-          "category": "要闻",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": "文化中国行丨千年溇港，藏着东方治水“密码”-太湖溇港 位于浙江省湖州市南太湖沿岸被誉为“江南都江堰”是一套沿用两千余年的棋盘式超级水网先民们凭借“横塘纵溇”的精妙布局在滨湖滩涂之上疏河筑圩构建起蓄泄兼顾 排灌结合的水利体系它不仅兼具排涝 灌"
-        },
-        {
-          "url": "https://www.news.cn/politics/20260911/7a7c88d4e77d4d2c9a80d0718d52fd99/c.html",
-          "title": "中国知识产权行政执法十大案例发布",
-          "source": "新华网",
-          "category": "政策",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": "新华社长沙9月10日电（记者赵怡宁、戴小河）由国家市场监督管理总局与世界知识产权组织共同主办的第二届知识产权执法国际交流大会10日在湖南长沙开幕，会上发布了2025年—2026年中国知识产权行政执法十大案例，集中展现了中国市场监管部门加强知"
-        },
-        {
-          "url": "https://www.news.cn/politics/20260911/0df3ecb0694e45fab51ab19170db1d90/c.html",
-          "title": "首套海上保护区数据集面世",
-          "source": "新华网",
-          "category": "经济",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": "新华社天津9月10日电（记者周润健）记者从交通运输部北海航海保障中心获悉，由中心牵头实施的全国首套S-122海上保护区专题数据集近日编制完成，并顺利通过船载终端加载测试。这一成果将海洋保护区法定管控边界转化为标准化航海数据，推动生态保护法规"
-        },
-        {
-          "url": "https://www.news.cn/politics/20260911/fc09e139ec174d00b1183bcbe55fac4b/c.html",
-          "title": "坚持以正确政绩观高质量推进国防和军队现代化——军队开展树立和践行正确政绩观学习教育取得明显成效",
-          "source": "新华网",
-          "category": "民生",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": "新华社北京9月10日电题：坚持以正确政绩观高质量推进国防和军队现代化——军队开展树立和践行正确政绩观学习教育取得明显成效"
-        },
-        {
-          "url": "https://www.news.cn/politics/20260911/289fce5980934ce18604525efd77d8aa/c.html",
-          "title": "凝智献策聚力 赋能塞上江南——党外院士专家与留学人员国情考察服务团走进宁夏",
-          "source": "新华网",
-          "category": "要闻",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": "新华社银川9月10日电题：凝智献策聚力赋能塞上江南——党外院士专家与留学人员国情考察服务团走进宁夏"
-        },
-        {
-          "url": "https://www.news.cn/politics/20260910/1f6c34045d984158b154d530fde9b54f/c.html",
-          "title": "赓续长征精神 奋进复兴征程丨在“红军村”听“红色主讲人”话峥嵘",
-          "source": "新华网",
-          "category": "要闻",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": "新华社南昌9月10日电题：在“红军村”听“红色主讲人”话峥嵘"
-        },
-        {
-          "url": "https://www.news.cn/politics/20260910/5087a79deec045c18329e2ae05dbbc7f/c.html",
-          "title": "加快建设金融强国、服务经济社会高质量发展——国新办发布会聚焦金融领域“十五五”时期工作重点",
-          "source": "新华网",
-          "category": "政策",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": "新华社北京9月10日电题：加快建设金融强国、服务经济社会高质量发展——国新办发布会聚焦金融领域“十五五”时期工作重点"
-        },
-        {
-          "url": "https://www.news.cn/politics/20260910/3941484c6ca84e55a1a7d5cce1958aa7/c.html",
-          "title": "“新华语典”携手多方共建工业互联网语料底座",
-          "source": "新华网",
-          "category": "要闻",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": ""
-        },
-        {
-          "url": "https://www.news.cn/politics/20260910/1ba332f35d2d4b23b858616f16eadc78/c.html",
-          "title": "国家档案局印发预案规范档案安全事故应急处置工作",
-          "source": "新华网",
-          "category": "政策",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": ""
-        },
-        {
-          "url": "https://www.news.cn/politics/20260910/cec7423d6fe84e9ab3bd5dc68768869f/c.html",
-          "title": "完善乡村振兴投入机制相关实施方案印发——如何引导更多资金流向“三农”领域",
-          "source": "新华网",
-          "category": "政策",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": ""
-        },
-        {
-          "title": "和音丨共同书写全球南方团结自强新篇章",
-          "url": "http://opinion.people.com.cn/n1/2026/0914/c461529-40797890.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": ""
-        },
-        {
-          "title": "开创“大金砖合作”高质量发展新局面",
-          "url": "http://opinion.people.com.cn/n1/2026/0911/c461529-40796447.html",
-          "source": "人民网",
-          "category": "国际",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": ""
-        },
-        {
-          "title": "为应对时代挑战发挥更大金砖作用",
-          "url": "http://world.people.com.cn/n1/2025/0910/c1002-40560419.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": ""
-        },
-        {
-          "title": "携手推动“大金砖合作”高质量发展",
-          "url": "http://world.people.com.cn/n1/2026/0912/c1002-40797304.html",
-          "source": "人民网",
-          "category": "国际",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": ""
-        },
-        {
-          "title": "勇做时代先锋 展现金砖担当",
-          "url": "http://opinion.people.com.cn/n1/2026/0913/c461529-40797640.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": ""
-        },
-        {
-          "title": "金砖国家媒体人、专家：期待2027金砖“中国年”",
-          "url": "http://world.people.com.cn/n1/2026/0914/c1002-40798401.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": ""
-        },
-        {
-          "title": "习近平结束出席金砖国家领导人第十八次会晤",
-          "url": "http://politics.people.com.cn/n1/2026/0914/c1024-40797887.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": ""
-        },
-        {
-          "title": "为全球南方聚力 启金砖合作新程",
-          "url": "http://politics.people.com.cn/n1/2026/0914/c461001-40797888.html",
-          "source": "人民网",
-          "category": "国际",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": ""
-        },
-        {
-          "title": "习近平出席金砖国家领导人第十八次会晤第二阶段会议并发表重要讲话",
-          "url": "http://politics.people.com.cn/n1/2026/0914/c1024-40797886.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": ""
-        },
-        {
-          "title": "习近平出席金砖国家领导人第十八次会晤第一阶段会议并发表重要讲话",
-          "url": "http://politics.people.com.cn/n1/2026/0913/c1024-40797627.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": ""
-        },
-        {
-          "title": "从喀山、天津到新德里,习主席都提到中印最大\"公约数\"",
-          "url": "http://politics.people.com.cn/n1/2026/0913/c461001-40797821.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": ""
-        },
-        {
-          "title": "开启金砖合作第三个\"金色十年\",习近平阐述中国主张",
-          "url": "http://politics.people.com.cn/n1/2026/0914/c461001-40798607.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": ""
-        },
-        {
-          "title": "金砖国家领导人第十八次会晤新德里宣言(全文)",
-          "url": "http://politics.people.com.cn/n1/2026/0914/c1001-40798629.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": ""
-        },
-        {
-          "title": "金砖国家致力于做推动文明互鉴的先锋",
-          "url": "http://world.people.com.cn/n1/2026/0914/c1002-40797921.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": ""
-        },
-        {
-          "title": "为金砖合作增效 为全球南方赋能",
-          "url": "http://politics.people.com.cn/n1/2026/0915/c461001-40798645.html",
-          "source": "人民网",
-          "category": "国际",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": ""
-        },
-        {
-          "title": "为推动“大金砖合作”高质量发展定向领航",
-          "url": "http://politics.people.com.cn/n1/2026/0914/c461001-40797891.html",
-          "source": "人民网",
-          "category": "国际",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": ""
-        },
-        {
-          "title": "从上合到金砖,读懂大国外交的稳与进",
-          "url": "http://politics.people.com.cn/n1/2026/0915/c461001-40798644.html",
-          "source": "人民网",
-          "category": "国际",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": ""
-        },
-        {
-          "title": "《退役军人服务和保障\"十五五\"规划》印发",
-          "url": "http://politics.people.com.cn/n1/2026/0915/c1001-40798643.html",
-          "source": "人民网",
-          "category": "政策",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": ""
-        },
-        {
-          "title": "平陆运河,何以落笔新时代?",
-          "url": "http://politics.people.com.cn/n1/2026/0915/c461001-40798640.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": ""
-        },
-        {
-          "title": "北京协和医院,仁心仁术济苍生",
-          "url": "http://politics.people.com.cn/n1/2026/0915/c461001-40798641.html",
-          "source": "人民网",
-          "category": "要闻",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": ""
-        },
-        {
-          "title": "中共中央办公厅 国务院办公厅 中央军委办公厅印发《退役军人服务和保障“十五五”规划》",
-          "url": "https://www.gov.cn/zhengce/202609/content_7081017.htm",
-          "source": "中国政府网",
-          "category": "政策",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": ""
-        },
-        {
-          "title": "市场监督管理所条例",
-          "url": "https://www.gov.cn/zhengce/content/202609/content_7080735.htm",
-          "source": "中国政府网",
-          "category": "政策",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": ""
-        },
-        {
-          "title": "国务院办公厅关于加强中小企业回款难问题治理有关工作的通知",
-          "url": "https://www.gov.cn/zhengce/content/202609/content_7080627.htm",
-          "source": "中国政府网",
-          "category": "政策",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": ""
-        },
-        {
-          "title": "电力安全事故应急处置和调查处理条例",
-          "url": "https://www.gov.cn/zhengce/content/202609/content_7080188.htm",
-          "source": "中国政府网",
-          "category": "政策",
-          "date": "2026-09-15",
-          "time": "09:17",
-          "summary": ""
-        },
-        {
-          "title": "中办国办印发《党政领导干部生态环境损害责任追究办法》",
-          "url": "https://www.gov.cn/zhengce/202608/content_7079098.htm",
-          "source": "中国政府网",
-          "category": "政策",
-          "date": "2026-09-15",
-          "time": "09:17",
           "summary": ""
         }
       ]
